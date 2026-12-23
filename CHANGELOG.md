@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24
+
+Stable 0.2 release (Heaviside). Same as 0.2.0-rc.2.
+
+This line adds multiple cuelists and Button Boards, live audio inputs, audio and video Timeline nodes, play rate and pitch, fade curves, timecode (LTC, MTC, OSC), 64-channel output, themes, standby preload, folder-drop import, and a large playback and reliability pass. See [0.2.0-rc.1] and [0.2.0-rc.2] for the full list.
+
 ## [0.2.0-rc.2] - 2026-11-26
 
 Second 0.2 release candidate (Heaviside).
